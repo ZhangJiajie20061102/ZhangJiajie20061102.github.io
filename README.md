@@ -29,7 +29,7 @@
 
 ## 功能
 
-- **项目卡片**：十个公开仓库、十个入口，状态徽章区分「在线可用 / 已开源 / 仅微信内 / 仅本地」，按技术栈筛选（小程序 / Python / Java / 前端 / 数据）
+- **项目卡片**：十一个公开仓库、十一个入口，状态徽章区分「在线可用 / 已开源 / 仅微信内 / 仅本地」，按技术栈筛选（小程序 / Python / Java / 前端 / 数据）
 - **滚动入场**：`IntersectionObserver` 驱动，同组元素依次错开 70ms；尊重 `prefers-reduced-motion`
 - **响应式**：≥820px 双列卡片，更窄自动单列；移动端隐藏次级导航
 - **无障碍**：筛选按钮带 `aria-pressed`，键盘焦点有可见描边，结果区域用 `aria-live` 播报
@@ -86,6 +86,7 @@ python -m http.server 8000
 |---|---|
 | [favorita-bi](https://github.com/ZhangJiajie20061102/favorita-bi) | 厄瓜多尔超市 266 万行日销：星型模型 + DAX 度量 + LightGBM 时序预测（RMSLE 0.383） |
 | [ecommerce-customer-analytics](https://github.com/ZhangJiajie20061102/ecommerce-customer-analytics) | UCI Online Retail II 103 万行：DuckDB SQL、RFM 分层、同期群留存与复购分析 |
+| [backtest-factors](https://github.com/ZhangJiajie20061102/backtest-factors) | A 股 27 只标的横截面因子回测：动量 / 反转 / 低波 5 因子对比，含成本敏感性与 14 项测试 |
 | [shop-assistant-miniprogram](https://github.com/ZhangJiajie20061102/shop-assistant-miniprogram) | 微信小程序进销存，云开发数据库 + Vant + ECharts |
 | [qq-chat-demo](https://github.com/ZhangJiajie20061102/qq-chat-demo) | 多线程 socket 聊天程序，76 项自动化测试 |
 | [hanoi-3d-game](https://github.com/ZhangJiajie20061102/hanoi-3d-game) | 纯原生 3D 汉诺塔，递归自动解题 |
