@@ -31,6 +31,11 @@
 
 - **项目卡片**：十一个公开仓库、十一个入口，状态徽章区分「在线可用 / 已开源 / 仅微信内 / 仅本地」，按技术栈筛选（小程序 / Python / Java / 前端 / 数据）
 - **滚动入场**：`IntersectionObserver` 驱动，同组元素依次错开 70ms；尊重 `prefers-reduced-motion`
+- **测试统计**：11 个公开仓库中 5 个有自动化测试，合计 **134 项**（逐套实跑通过）：
+  qq-chat-demo 76（协议 35 + 界面 41）、netdoctor 25（unittest）、
+  shop-assistant-miniprogram 15（`node tools/test-seed.js`）、
+  backtest-factors 14（pytest）、ecommerce-customer-analytics 4（pytest）；
+  其余 6 个仓库（favorita-bi、wenqu、attendance、hanoi-3d-game、my-website、本主页仓库）暂无自动化测试
 - **响应式**：≥820px 双列卡片，更窄自动单列；移动端隐藏次级导航
 - **无障碍**：筛选按钮带 `aria-pressed`，键盘焦点有可见描边，结果区域用 `aria-live` 播报
 
